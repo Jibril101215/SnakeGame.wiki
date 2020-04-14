@@ -8,7 +8,7 @@
 ## **How to Play**
 
 1.  Use the arrow keys (→ ← ↑ ↓) on the keyboard to move the snake around to search for food.
-2.  Reach the food before it disappears and reappears at a different location in the game.
+2.  Reach the food before it disappears and reappears at a different location in the game. Points are deducted if the food is not reached on time.
 3.  Avoid touching all obstacles (presented as "=") and the snake's own body (presented as "*") as that would end the game when touched by the snake.
 4.  Every time the snake eats a food, a new obstacle, "=" appears on the screen at random location.
 
