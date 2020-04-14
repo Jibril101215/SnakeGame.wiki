@@ -13,4 +13,4 @@
 4.  Every time the snake eats a food, a new obstacle, "=" appears on the screen at random location.
 
 ## **User Interface**
-![snakegame](https://user-images.githubusercontent.com/49894406/79202509-4b1d4a80-7e6c-11ea-99f8-571bae6dae71.jpg)
+![snakegame](https://user-images.githubusercontent.com/49894406/79202902-d72f7200-7e6c-11ea-83e2-b80aa2c6f0d4.jpg)
