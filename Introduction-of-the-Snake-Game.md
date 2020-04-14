@@ -1,12 +1,14 @@
-_Welcome to the Snake Game wiki!_
+## **Overview of Gameplay**
 
-# **Introduction**
+* **Story:** Players controls the movement of the snake in order to find for food. However, several obstacles in the game will cause the player to lose and ends the game. As the food is being consumed, the snake will start to grow longer and more obstacles will appear.  At the end of the gameplay, a game score will be displayed.
+* **Goal:** Obtain the highest score / longest snake possible.
+* **Genre:** Single-player arcade
+* **Target Platform(s):** Personal Computer (Command Prompt)
 
-***
+## **How to Play**
 
-* #### In the game of Snake, the players are to use the arrow keys to move the snake around as to find for food. As the food is being consumed, the snake will start to grow longer. However, there are obstacles in the game which the players will face. 
-
-* #### Firstly, would be touching its own body throughout the game, as this would end the game. Besides that, the game will also end if the snake were to come in contact with the equal sign(=). As for this Snake Game, the player could move off the screen and come back from the opposite end.
-
-* #### The goal of the game is to try and achieve the highest score possible as the snake as grows longer. 
+1.  Use the arrow keys (→ ← ↑ ↓) on the keyboard to move the snake around to search for food.
+2.  Reach the food before it disappears and reappears at a different location in the game.
+3.  Avoid touching all obstacles (presented as "=") and the snake's own body (presented as "*") as that would end the game when touched by the snake.
+4.  Every time the snake eats a food, a new obstacle, "=" appears on the screen at random location.
 
