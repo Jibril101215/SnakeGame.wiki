@@ -14,3 +14,5 @@
 
 ## **User Interface**
 ![snakegame](https://user-images.githubusercontent.com/49894406/79202902-d72f7200-7e6c-11ea-83e2-b80aa2c6f0d4.jpg)
+
+![snakegame2](https://user-images.githubusercontent.com/49894406/79203161-32f9fb00-7e6d-11ea-9c6d-6666c5b2b16f.jpg)
