@@ -1,6 +1,6 @@
 ## **Overview of Gameplay**
 
-* **Story:** Players controls the movement of the snake in order to find for food. However, several obstacles in the game will cause the player to lose and ends the game. As the food is being consumed, the snake will start to grow longer and more obstacles will appear.  At the end of the gameplay, a game score will be displayed.
+* **Story:** Players control the movement of the snake in order to find for food. However, several obstacles in the game will cause the player to lose and ends the game. As the food is being consumed, the snake will start to grow longer and more obstacles will appear.  At the end of the gameplay, a game score will be displayed.
 * **Goal:** Obtain the highest score / longest snake possible.
 * **Genre:** Single-player arcade
 * **Target Platform(s):** Personal Computer (Command Prompt)
