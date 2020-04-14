@@ -12,5 +12,5 @@
 3.  Avoid touching all obstacles (presented as "=") and the snake's own body (presented as "*") as that would end the game when touched by the snake.
 4.  Every time the snake eats a food, a new obstacle, "=" appears on the screen at random location.
 
-##Gameplay
+## **User Interface**
 ![snakegame](https://user-images.githubusercontent.com/49894406/79202509-4b1d4a80-7e6c-11ea-99f8-571bae6dae71.jpg)
